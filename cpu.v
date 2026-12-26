@@ -1,2 +1,2 @@
-module cpu;
+module cpu(input wire clk);
 endmodule
